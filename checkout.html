@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | CAPVERSE</title>
+<meta name="description" content="CAPVERSE - premium baseball, snapback, trucker, bucket and dad caps made in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+<div id="site-header"></div>
+<div class="wrap page-title"><h1>Checkout</h1><p>Demo store: no real payment is taken.</p></div>
+<main class="wrap"><div id="cowrap"><div class="cart">
+<form class="form" id="cof"><h3 style="margin-top:0">Contact</h3>
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" required pattern="[0-9]{10}" inputmode="numeric" placeholder="10-digit mobile number" autocomplete="tel"></label>
+<label class="full">Email<input type="email" name="email" required autocomplete="email"></label>
+<h3>Delivery address</h3>
+<label class="full">Address<input name="address" required autocomplete="street-address"></label>
+<label>City<input name="city" required autocomplete="address-level2"></label>
+<label>PIN code<input name="pin" required pattern="[0-9]{6}" inputmode="numeric" placeholder="6 digits" autocomplete="postal-code"></label>
+<h3>Payment</h3>
+<label class="full">Method<select name="pay"><option>Cash on delivery</option><option>UPI (demo)</option><option>Credit / debit card (demo)</option></select></label>
+<button class="btn full" style="grid-column:1/-1;margin-top:8px" type="submit">Place order</button></form>
+<aside class="summary"><h3>Your order</h3><div id="items"></div><div style="border-top:1px solid #cfcfcd;margin:8px 0"></div><div id="sum"></div>
+<form class="coupon" id="cform"><input placeholder="Coupon code" aria-label="Coupon code"><button type="submit">Apply</button></form></aside></div></div></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

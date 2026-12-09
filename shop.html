@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | CAPVERSE</title>
+<meta name="description" content="CAPVERSE - premium baseball, snapback, trucker, bucket and dad caps made in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+<div class="wrap page-title"><h1>Shop all caps</h1><p>Search, filter by shape and set your budget.</p></div>
+<main class="wrap section" style="padding-top:10px"><div class="shop">
+<aside class="filters">
+ <div><h4>Search</h4><input type="search" id="q" placeholder="Name, shape or colour" aria-label="Search caps"></div>
+ <div><h4>Collection</h4><div class="chips" id="chips"></div></div>
+ <div><h4>Max price: <span id="pv">₹2,000</span></h4><input type="range" id="price" min="500" max="2000" step="50" value="2000" aria-label="Maximum price"></div>
+ <div><h4>Sort by</h4><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div>
+</aside>
+<section><div class="bar"><span id="count"></span></div><div class="grid" id="grid"></div></section>
+</div></main>
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
